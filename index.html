@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Piano Opus Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- Transparent Piano Key Background -->
+    <div class="piano-floor">
+        <div class="white-key"></div><div class="white-key"></div>
+        <div class="white-key"></div><div class="white-key"></div>
+        <div class="white-key"></div><div class="white-key"></div>
+        <div class="white-key"></div><div class="white-key"></div>
+        <div class="white-key"></div><div class="white-key"></div>
+    </div>
+
+    <div class="glass-wrapper">
+        <!-- LEFT: THE SPINNING ALBUM -->
+        <section class="player-main">
+            <div class="vinyl-container">
+                <div class="vinyl-record">
+                    <div class="album-art">
+                        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=1000&auto=format&fit=crop" alt="Album Art">
+                    </div>
+                    <div class="vinyl-hole"></div>
+                </div>
+            </div>
+
+            <div class="now-playing">
+                <h1>Nocturnal Symphony</h1>
+                <p>Frederic Chopin | Op. 9 No. 2</p>
+            </div>
+
+            <div class="controls">
+                <div class="progress-area">
+                    <span>02:14</span>
+                    <div class="bar-bg"><div class="bar-fill"></div></div>
+                    <span>04:30</span>
+                </div>
+                <div class="buttons">
+                    <i class='bx bx-shuffle'></i>
+                    <i class='bx bx-skip-previous'></i>
+                    <div class="play-btn"><i class='bx bx-play'></i></div>
+                    <i class='bx bx-skip-next'></i>
+                    <i class='bx bx-repeat'></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT: THE PIANO-KEY PLAYLIST -->
+        <aside class="playlist-sidebar">
+            <h3 class="list-title">The Grand Collection</h3>
+            <div class="piano-roll">
+                <!-- Song Item 1 -->
+                <div class="song-key active">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">01</span>
+                        <div class="text">
+                            <h4>Moonlight Sonata</h4>
+                            <span>Beethoven</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Many Song Items -->
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">02</span>
+                        <div class="text"><h4>Clair de Lune</h4><span>Debussy</span></div>
+                    </div>
+                </div>
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">03</span>
+                        <div class="text"><h4>Winter Wind</h4><span>Chopin</span></div>
+                    </div>
+                </div>
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">04</span>
+                        <div class="text"><h4>Canon in D</h4><span>Pachelbel</span></div>
+                    </div>
+                </div>
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">05</span>
+                        <div class="text"><h4>Swan Lake</h4><span>Tchaikovsky</span></div>
+                    </div>
+                </div>
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">06</span>
+                        <div class="text"><h4>La Campanella</h4><span>Liszt</span></div>
+                    </div>
+                </div>
+                <div class="song-key">
+                    <div class="key-top"></div>
+                    <div class="song-content">
+                        <span class="track-num">07</span>
+                        <div class="text"><h4>Turkish March</h4><span>Mozart</span></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>
